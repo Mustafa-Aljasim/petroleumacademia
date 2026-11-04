@@ -31,6 +31,16 @@
   },
     {
     "published": true,
+    "title": "Pressure Transient Analysis (PTA) Comparison Tool",
+    "title_ar": "أداة مقارنة تحليل الضغط الانتقالي",
+    "description": "This application is designed to compare results from Pressure Transient Analysis (PTA)",
+    "description_ar": "صُمم هذا التطبيق لمقارنة نتائج تحليل الضغط الانتقالي (PTA)",
+    "category": "reservoir-engineering",
+    "labels": ["Pressure transient analysis", "Reservoir engineering"],
+    "url": "https://ptacompare.streamlit.app/"
+  },
+    {
+    "published": true,
     "title": "Tool to Assist in QC of PVT laboratory reports",
     "title_ar": "اداة التحقق من دقة التقارير المختبرية",
     "description": "This application is designed to help doing consistency check for PVT lab reports.",
