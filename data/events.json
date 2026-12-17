@@ -12,5 +12,21 @@
     "destinationUrl": "",
     "buttonLabel": "",
     "published": false
+  },
+  {
+    "id": "reservoir-surveillance-management-2026-12-19",
+    "topic": "Introduction to Reservoir Surveillance and Management",
+    "topic_ar": "مقدمة في مراقبة المكامن وإدارتها",
+    "instructor": "Mustafa A. Aljasim",
+    "instructor_ar": "مصطفى الجاسم",
+    "description": "Free live lecture for university students. Learn how reservoir engineers use pressure, production and injection data to understand reservoir performance.",
+    "description_ar": "محاضرة مباشرة مجانية لطلبة الجامعات حول استخدام بيانات الضغط والإنتاج والحقن لفهم أداء المكمن.",
+    "startAt": "2026-12-19T15:00:00+03:00",
+    "location": "Google Meet",
+    "destinationUrl": "https://meet.google.com/jcq-cstp-rfp",
+    "buttonLabel": "Join on Google Meet",
+    "buttonLabel_ar": "انضم عبر Google Meet",
+    "poster": "/assets/events/reservoir-surveillance-2026-12-19.webp",
+    "published": true
   }
 ]

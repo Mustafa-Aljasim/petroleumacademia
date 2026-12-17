@@ -27,6 +27,17 @@
       entries.forEach(event => {
         const state=model.stateAt(event,now), card=node('article','',state==='ended'?'ended-card':'catalog-card event-card');
         const localized=key=>typeof (lang==='ar'&&event[`${key}_ar`]||event[key])==='string'?(lang==='ar'&&event[`${key}_ar`]||event[key]):'';
+        if (state !== 'ended' && typeof event.poster === 'string' && /^\/assets\/events\/[a-z0-9][a-z0-9-]*\.(?:avif|webp|png|jpe?g)$/.test(event.poster)) {
+          const poster = node('img', '', 'event-poster');
+          poster.alt = '';
+          poster.width = 1080;
+          poster.height = 1350;
+          poster.decoding = 'async';
+          poster.loading = 'lazy';
+          poster.addEventListener('error', () => poster.remove(), {once: true});
+          poster.src = event.poster;
+          card.append(poster);
+        }
         card.append(node('h2',localized('topic')),node('p',`${t.instructor}: ${localized('instructor')}`));
         if(localized('description')&&state!=='ended')card.append(node('p',localized('description')));
         const date=node('time',new Intl.DateTimeFormat(lang==='ar'?'ar-IQ':'en-GB',{timeZone:'Asia/Baghdad',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(event.start));date.dateTime=event.startAt;card.append(date,node('small',t.time,'event-timezone'));
