@@ -9,6 +9,7 @@ window.PA_CONFIG = {
     linkedin: 'https://www.linkedin.com/company/petroleumacademia',
     instagram: 'https://www.instagram.com/petroleum_academia/',
     facebook: '',
+    youtube: 'https://www.youtube.com/@petroleumacademia2920',
     telegram: 'https://t.me/petroleumacademia'
   },
   email: 'petroleumacademia@gmail.com',

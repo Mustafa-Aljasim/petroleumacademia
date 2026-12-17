@@ -17,7 +17,7 @@
     const arrow = document.createElement('span'); arrow.textContent = '↗'; arrow.setAttribute('aria-hidden', 'true');
     text.append(name, sub); link.append(text, arrow); contacts.append(link);
   };
-  const labels = { linkedin: ['LinkedIn', 'Ideas, insights & professional connections'], instagram: ['Instagram', 'Learning content & updates'], facebook: ['Facebook', 'Connect with our community'], telegram: ['Telegram', 'Follow our updates'] };
+  const labels = { linkedin: ['LinkedIn', 'Ideas, insights & professional connections'], instagram: ['Instagram', 'Learning content & updates'], facebook: ['Facebook', 'Connect with our community'], youtube: ['YouTube', 'Watch lectures and tutorials'] };
   Object.entries(labels).forEach(([key, [label, detail]]) => {
     const href = safeUrl(config.social?.[key]); if (href) addContact(label, detail, href, true);
   });

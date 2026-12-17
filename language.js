@@ -77,9 +77,9 @@
     'Let’s talk': 'لنتحدث عن', 'petroleum engineering': 'هندسة النفط',
     'Stay connected, explore new ideas, or get in touch.': 'ابقَ على تواصل، واستكشف أفكارًا جديدة، أو تواصل معنا مباشرة.',
     'We’d be glad to hear from you.': 'يسعدنا أن نسمع منك.',
-    'LinkedIn': 'لينكدإن', 'Instagram': 'إنستغرام', 'Facebook': 'فيسبوك', 'Telegram': 'تيليغرام',
+    'LinkedIn': 'لينكدإن', 'Instagram': 'إنستغرام', 'Facebook': 'فيسبوك', 'Telegram': 'تيليغرام', 'YouTube': 'يوتيوب',
     'Ideas, insights & professional connections': 'أفكار ورؤى وتواصل مهني', 'Learning content & updates': 'محتوى تعليمي ومستجدات',
-    'Connect with our community': 'تواصل مع مجتمعنا', 'Follow our updates': 'تابع مستجداتنا',
+    'Connect with our community': 'تواصل مع مجتمعنا', 'Follow our updates': 'تابع مستجداتنا', 'Watch lectures and tutorials': 'شاهد المحاضرات والشروحات',
     'Email': 'البريد الإلكتروني', 'Phone': 'الهاتف', 'Call now!': 'اتصل الآن!',
     'Resource': 'مصدر',
     'Practical knowledge. Lasting understanding.': 'معرفة عملية. فهم راسخ.', 'Back to top ↑': 'العودة إلى الأعلى ↑'
