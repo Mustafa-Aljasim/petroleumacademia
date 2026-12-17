@@ -24,5 +24,15 @@
     "category_ar": "هندسة المكامن",
     "instagramUrl": "https://www.instagram.com/p/Dgu3TzjiGUa/",
     "published": true
+  },
+  {
+    "id": "descriptive-well-testing",
+    "title": "Descriptive Well Testing",
+    "title_ar": "اختبارات الآبار الوصفية",
+    "date": "2026-09-15",
+    "category": "Pressure Transient Analysis",
+    "category_ar": "تحليل الضغط العابر",
+    "instagramUrl": "https://www.instagram.com/p/DdVWXdciFs6/",
+    "published": true
   }
 ]
