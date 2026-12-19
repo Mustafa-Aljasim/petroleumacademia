@@ -22,6 +22,7 @@
     "description": "Free live lecture for university students. Learn how reservoir engineers use pressure, production and injection data to understand reservoir performance.",
     "description_ar": "محاضرة مباشرة مجانية لطلبة الجامعات حول استخدام بيانات الضغط والإنتاج والحقن لفهم أداء المكمن.",
     "startAt": "2026-12-19T15:00:00+03:00",
+    "endAt": "2026-12-19T19:39:19+03:00",
     "location": "Google Meet",
     "destinationUrl": "https://meet.google.com/jcq-cstp-rfp",
     "buttonLabel": "Join on Google Meet",
