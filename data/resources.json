@@ -18,5 +18,19 @@
     "url": "https://example.com/replace-with-real-resource",
     "buttonLabel": "Open Resource",
     "published": false
+  },
+  {
+    "id": "reservoir-surveillance-management-lecture-2026-12-19",
+    "title": "Introduction to Reservoir Surveillance and Management",
+    "title_ar": "مقدمة في مراقبة المكامن وإدارتها",
+    "description": "Slides from Mustafa Aljasim’s December 19, 2026 university lecture on pressure surveillance, production data, and reservoir forecasting.",
+    "description_ar": "سلايدات محاضرة مصطفى الجاسم لطلبة الجامعات يوم 19 كانون الأول 2026، عن مراقبة الضغط وبيانات الإنتاج والتنبؤ بأداء المكامن.",
+    "category": "Lecture slides",
+    "category_ar": "سلايدات المحاضرة",
+    "format": "PDF",
+    "url": "/downloads/reservoir-surveillance-management-2026-12-19.pdf",
+    "buttonLabel": "Download PDF",
+    "buttonLabel_ar": "تنزيل ملف PDF",
+    "published": true
   }
 ]
